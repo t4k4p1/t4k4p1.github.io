@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Health Hub は、家族が自分の Fitbit と Withings のデータを自分たちの Google スプレッドシートに集めるための個人用ツールです。">
+  <meta name="theme-color" content="#fbfaf6">
+  <title>Health Hub</title>
+  <link rel="canonical" href="https://t4k4p1.github.io/health-hub/">
+  <link rel="stylesheet" href="health-hub.css">
+</head>
+<body>
+  <main>
+    <h1>Health Hub</h1>
+    <p class="lead">家族2人が、自分の Fitbit と Withings の記録を自分たちの Google スプレッドシートにまとめるための個人用ツールです。</p>
+    <p class="en">Health Hub is a personal tool that lets two family members collect their own Fitbit and Withings data into their own Google Sheets spreadsheet.</p>
+
+    <h2>何をするアプリか</h2>
+    <p>Google Apps Script で動き、本人が許可したアカウントから健康データを読み取って、本人たちが所有するスプレッドシートに日ごとに記録します。歩数や睡眠、体重の推移を自分たちで振り返るために使います。</p>
+    <p class="en">It runs on Google Apps Script. With each user's permission, it reads their health data and records it day by day in a spreadsheet the family owns, so they can review their own steps, sleep and weight over time.</p>
+
+    <h2>使うデータ</h2>
+    <table>
+      <tr><th>Fitbit（Google Health API）</th><td>歩数・活動量、睡眠、心拍、体組成などの測定値。すべて読み取り専用の権限で取得します。</td></tr>
+      <tr><th>Withings</th><td>体重・体脂肪率などの体組成の測定値（読み取りのみ）。</td></tr>
+    </table>
+    <p>データの書き込み・変更・削除は行いません。</p>
+    <p class="en">Fitbit (via the Google Health API): steps and activity, sleep, heart rate and body measurements, all with read-only access. Withings: body composition measurements, read-only. The app never writes, changes or deletes health data.</p>
+
+    <h2>利用者</h2>
+    <p>開発者本人とその家族だけが使う非公開のツールです。一般の方への提供はしていません。</p>
+    <p class="en">This is a private tool used only by the developer and their family. It is not offered to the public.</p>
+
+    <nav class="links" aria-label="関連ページ">
+      <a href="privacy/">プライバシーポリシー / Privacy Policy</a>
+      <a href="../">トップページ</a>
+    </nav>
+  </main>
+</body>
+</html>
